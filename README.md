@@ -1,6 +1,7 @@
 # Harish Kumar K — Portfolio
 
 A responsive personal portfolio built with plain HTML, CSS, and JavaScript.
+The site opens in dark mode; use the theme button in the navigation to switch modes. Your choice is saved in the browser.
 
 ## Live site
 
