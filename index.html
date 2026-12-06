@@ -12,6 +12,9 @@
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
+  <div class="scroll-progress" id="bar" aria-hidden="true"></div>
+  <canvas id="web" aria-hidden="true"></canvas>
+  <canvas id="crawler" aria-hidden="true"></canvas>
   <header class="nav-wrap">
     <nav class="nav" aria-label="Main navigation">
       <a class="brand" href="#top" aria-label="Harish Kumar home">
@@ -25,6 +28,8 @@
         <a href="#about">About</a>
         <a href="#work">Work</a>
         <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
         <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode is on. Switch to light mode" aria-pressed="true">
           <span class="theme-icon" aria-hidden="true">☼</span>
@@ -95,13 +100,20 @@
         <h2>Selected <em>projects</em></h2>
       </div>
       <article class="project-card reveal">
-        <div class="project-preview">
-          <div class="chat-window">
-            <div class="chat-bar"><span></span><span></span><span></span><small>Healthcare Assistant</small></div>
-            <div class="chat-body">
-              <div class="bubble question">What does my insurance cover?</div>
-              <div class="bubble answer"><span class="answer-icon">✦</span><p>Based on your policy document, outpatient coverage includes ...</p></div>
-              <div class="source-pill"><span>▧</span> 3 sources retrieved</div>
+        <div class="project-preview" id="demo">
+          <div class="demo-card">
+            <div class="demo-top"><span class="demo-status"></span> Healthcare RAG <small>DEMO</small></div>
+            <div class="demo-body">
+              <div class="demo-questions" id="qs" aria-label="Example questions"></div>
+              <div class="demo-results">
+                <div class="demo-label">Retrieved context</div>
+                <div id="chunks"></div>
+                <div class="answer-box">
+                  <span>Answer</span>
+                  <p id="ans"></p>
+                  <small id="src"></small>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -143,7 +155,7 @@
       </div>
     </section>
 
-    <section class="skills section">
+    <section class="skills section" id="skills">
       <div class="skills-heading reveal">
         <div class="section-label"><span>04</span> Toolkit</div>
         <h2>Skills that <em>ship.</em></h2>
@@ -155,6 +167,14 @@
         <article><span class="skill-number">04</span><h3>Cloud & APIs</h3><p>Azure OpenAI, Azure Blob Storage, AWS Bedrock, FastAPI</p></article>
         <article><span class="skill-number">05</span><h3>Programming</h3><p>Python, SQL, Pandas, NumPy</p></article>
         <article><span class="skill-number">06</span><h3>Developer Tools</h3><p>Git, GitHub, VS Code, LLM application development</p></article>
+      </div>
+    </section>
+
+    <section class="education section" id="education">
+      <div class="section-label reveal"><span>05</span> Education</div>
+      <div class="education-card reveal">
+        <div><span>Bachelor of Engineering</span><h3>Electronics and Communication Engineering</h3></div>
+        <div class="education-meta"><strong>8.1 CGPA</strong><time>2022 – 2026</time></div>
       </div>
     </section>
 
