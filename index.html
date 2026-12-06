@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en" data-theme="dark">
 <head>
@@ -6,67 +5,52 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Harish Kumar K - Generative AI and AI Engineer portfolio">
   <title>Harish Kumar K | AI Engineer</title>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
   <div class="noise" aria-hidden="true"></div>
-
+  <div class="scroll-progress" id="bar" aria-hidden="true"></div>
+  <canvas id="web" aria-hidden="true"></canvas>
+  <canvas id="crawler" aria-hidden="true"></canvas>
   <header class="nav-wrap">
     <nav class="nav" aria-label="Main navigation">
       <a class="brand" href="#top" aria-label="Harish Kumar home">
         <span class="brand-mark">HK</span>
         <span>Harish Kumar</span>
       </a>
-
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
         <span></span><span></span>
       </button>
-
       <div class="nav-links" id="nav-links">
         <a href="#about">About</a>
         <a href="#work">Work</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
-
         <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode is on. Switch to light mode" aria-pressed="true">
           <span class="theme-icon" aria-hidden="true">☼</span>
           <span class="theme-label">Light mode</span>
         </button>
-
         <a class="nav-resume" href="Harishkumar_CV.pdf" target="_blank" rel="noopener">Resume <span>↗</span></a>
       </div>
     </nav>
   </header>
 
   <main id="top">
-
-    <!-- HERO SECTION -->
     <section class="hero section">
       <div class="hero-copy reveal">
-        <div class="status">
-          <span></span> Open to AI engineering opportunities
-        </div>
-
-        <h1>Building intelligent systems that turn <em>language into action.</em></h1>
-
-        <p class="hero-lead">
-          I'm Harish, a Generative AI engineer building RAG applications,
-          AI agents, and grounded conversational systems with Python and Azure.
-        </p>
-
+        <div class="status"><span></span> Open to AI engineering opportunities</div>
+        <h1>Building intelligent systems  that  turn <em> language into action.</em></h1>
+        <p class="hero-lead">I’m Harish, a Generative AI engineer building RAG applications, AI agents, and grounded conversational systems with Python and Azure.</p>
         <div class="hero-actions">
           <a class="button primary" href="#work">Explore my work <span>↓</span></a>
-          <a class="button secondary" href="mailto:harish004k@gmail.com">Let's talk <span>↗</span></a>
+          <a class="button secondary" href="mailto:harish004k@gmail.com">Let’s talk <span>↗</span></a>
         </div>
       </div>
-
       <div class="hero-visual reveal" aria-label="AI engineering profile">
         <div class="orb">
           <div class="orb-grid"></div>
@@ -76,268 +60,129 @@
           <span class="orbit-dot dot-one"></span>
           <span class="orbit-dot dot-two"></span>
         </div>
-
         <div class="floating-card card-top">
           <span class="card-icon">✦</span>
-          <div>
-            <strong>Generative AI</strong>
-            <small>LLMs & Agents</small>
-          </div>
+          <div><strong>Generative AI</strong><small>LLMs & Agents</small></div>
         </div>
-
         <div class="floating-card card-bottom">
           <span class="card-icon code-icon">&lt;/&gt;</span>
-          <div>
-            <strong>Python</strong>
-            <small>AI Applications</small>
-          </div>
+          <div><strong>Python</strong><small>AI Applications</small></div>
         </div>
       </div>
     </section>
 
-    <!-- CORE SKILLS -->
     <section class="ticker" aria-label="Core skills">
       <div class="ticker-track">
-        <span>PYTHON</span><b>◆</b>
-        <span>RAG</span><b>◆</b>
-        <span>LANGCHAIN</span><b>◆</b>
-        <span>LANGGRAPH</span><b>◆</b>
-        <span>AZURE AI</span><b>◆</b>
-        <span>VECTOR SEARCH</span><b>◆</b>
-
-        <span>PYTHON</span><b>◆</b>
-        <span>RAG</span><b>◆</b>
-        <span>LANGCHAIN</span><b>◆</b>
-        <span>LANGGRAPH</span><b>◆</b>
-        <span>AZURE AI</span><b>◆</b>
-        <span>VECTOR SEARCH</span><b>◆</b>
+        <span>PYTHON</span><b>◆</b><span>RAG</span><b>◆</b><span>LANGCHAIN</span><b>◆</b><span>LANGGRAPH</span><b>◆</b><span>AZURE AI</span><b>◆</b><span>VECTOR SEARCH</span><b>◆</b>
+        <span>PYTHON</span><b>◆</b><span>RAG</span><b>◆</b><span>LANGCHAIN</span><b>◆</b><span>LANGGRAPH</span><b>◆</b><span>AZURE AI</span><b>◆</b><span>VECTOR SEARCH</span><b>◆</b>
       </div>
     </section>
 
-    <!-- ABOUT SECTION -->
     <section class="about section" id="about">
-      <div class="section-label reveal">
-        <span>01</span> About
-      </div>
-
+      <div class="section-label reveal"><span>01</span> About</div>
       <div class="about-grid">
-        <h2 class="reveal">
-          Turning complex AI concepts into <em>practical solutions.</em>
-        </h2>
-
+        <h2 class="reveal">Turning complex AI concepts into <em>practical solutions.</em></h2>
         <div class="about-copy reveal">
-          <p>
-            I'm an aspiring AI Engineer specializing in Generative AI
-            and agentic workflows. My work focuses on connecting LLMs
-            with real documents, data, tools, and enterprise services.
-          </p>
-
-          <p>
-            I build systems that retrieve the right context, ground their
-            responses, and reduce hallucinations—creating AI experiences
-            that are useful, explainable, and ready for real-world problems.
-          </p>
-
+          <p>I’m an aspiring AI Engineer specializing in Generative AI and agentic workflows. My work focuses on connecting LLMs with real documents, data, tools, and enterprise services.</p>
+          <p>I build systems that retrieve the right context, ground their responses, and reduce hallucinations—creating AI experiences that are useful, explainable, and ready for real-world problems.</p>
           <div class="mini-stats">
-            <div>
-              <strong>1</strong>
-              <span>Healthcare RAG project</span>
-            </div>
-            <div>
-              <strong>6 mo.</strong>
-              <span>AI internship</span>
-            </div>
-            <div>
-              <strong>8.1</strong>
-              <span>B.E. CGPA</span>
-            </div>
+            <div><strong>1</strong><span>Healthcare RAG project</span></div>
+            <div><strong>6 mo.</strong><span>AI internship</span></div>
+            <div><strong>8.1</strong><span>B.E. CGPA</span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- PROJECTS SECTION -->
     <section class="work section" id="work">
       <div class="work-heading reveal">
-        <div class="section-label">
-          <span>02</span> Featured work
-        </div>
+        <div class="section-label"><span>02</span> Featured work</div>
         <h2>Selected <em>projects</em></h2>
       </div>
-
       <article class="project-card reveal">
-        <div class="project-preview">
-          <div class="chat-window">
-            <div class="chat-bar">
-              <span></span><span></span><span></span>
-              <small>Healthcare Assistant</small>
-            </div>
-
-            <div class="chat-body">
-              <div class="bubble question">
-                What does my insurance cover?
-              </div>
-
-              <div class="bubble answer">
-                <span class="answer-icon">✦</span>
-                <p>
-                  Based on your policy document, outpatient coverage includes ...
-                </p>
-              </div>
-
-              <div class="source-pill">
-                <span>▧</span> 3 sources retrieved
+        <div class="project-preview" id="demo">
+          <div class="demo-card">
+            <div class="demo-top"><span class="demo-status"></span> Healthcare RAG <small>DEMO</small></div>
+            <div class="demo-body">
+              <div class="demo-questions" id="qs" aria-label="Example questions"></div>
+              <div class="demo-results">
+                <div class="demo-label">Retrieved context</div>
+                <div id="chunks"></div>
+                <div class="answer-box">
+                  <span>Answer</span>
+                  <p id="ans"></p>
+                  <small id="src"></small>
+                </div>
               </div>
             </div>
           </div>
         </div>
-
         <div class="project-info">
           <span class="project-type">Healthcare · Generative AI</span>
-
           <h3>Healthcare RAG Assistant</h3>
-
-          <p>
-            An AI-powered document assistant that answers queries from
-            healthcare insurance documents using retrieval, embeddings,
-            and context-grounded generation.
-          </p>
-
+          <p>An AI-powered document assistant that answers queries from healthcare insurance documents using retrieval, embeddings, and context-grounded generation.</p>
           <ul class="project-list">
             <li>Document ingestion, extraction, chunking, and embedding pipelines</li>
-            <li>Integrated vector databases for efficient document storage and similarity-based retrieval</li>
-            <li>Used LangChain to build LLM-powered applications and retrieval pipelines</li>
-            <li>Built interactive chatbot interfaces using Streamlit</li>
-            <li>Integrated LLM APIs for natural language understanding and response generation</li>
+            <li>Hybrid semantic vector and BM25 keyword retrieval</li>
+            <li>Azure AI Search and prompt-grounded response generation</li>
           </ul>
-
           <div class="tech-tags">
-            <span>Python</span>
-            <span>LangChain</span>
-            <span>Azure OpenAI</span>
-            <span>Azure AI Search</span>
-            <span>RAG</span>
+            <span>Python</span><span>LangChain</span><span>Azure OpenAI</span><span>Azure AI Search</span><span>RAG</span>
           </div>
-
-          <a class="project-link" href="https://github.com/harish004k/healthcare-RAG-Assistant" target="_blank" rel="noopener">
-            View on GitHub <span>↗</span>
-          </a>
+          <a class="project-link" href="https://github.com/harish004k/healthcare-RAG-Assistant" target="_blank" rel="noopener">View on GitHub <span>↗</span></a>
         </div>
       </article>
     </section>
 
-    <!-- EXPERIENCE SECTION -->
     <section class="experience section" id="experience">
       <div class="experience-heading reveal">
-        <div class="section-label">
-          <span>03</span> Experience
-        </div>
-        <h2>Where I've <em>built.</em></h2>
+        <div class="section-label"><span>03</span> Experience</div>
+        <h2>Where I’ve <em>built.</em></h2>
       </div>
-
       <div class="timeline reveal">
-        <div class="timeline-marker">
-          <span></span>
-        </div>
-
+        <div class="timeline-marker"><span></span></div>
         <div class="timeline-content">
-          <div class="timeline-meta">
-            <span>Internship</span>
-            <time>Jan 2026 – Jun 2026</time>
-          </div>
-
+          <div class="timeline-meta"><span>Internship</span><time>Jan 2026 – Jun 2026</time></div>
           <h3>Generative AI Developer Intern</h3>
           <h4>Centaur Billing IT Solutions</h4>
-
-          <p>
-            Developed Generative AI applications and Retrieval-Augmented
-            Generation (RAG) chatbots to transform unstructured PDF documents
-            into searchable, context-aware knowledge systems. Worked on LLM
-            integration, document processing, AI workflows, and intelligent automation.
-          </p>
-
+          <p>Built Generative AI applications and RAG chatbots that transform PDF documents into reliable, searchable knowledge bases.</p>
           <ul>
-            <li>Developed RAG-based chatbot applications for querying PDF documents and generating context-aware responses</li>
-            <li>Implemented document ingestion, text extraction, preprocessing, and intelligent text chunking</li>
-            <li>Integrated vector databases for efficient document storage and similarity-based retrieval</li>
-            <li>Used LangChain to build LLM-powered applications and retrieval pipelines</li>
-            <li>Tested chatbot responses, retrieval accuracy, and document processing workflows</li>
-            <li>Built interactive chatbot interfaces using Streamlit</li>
-            <li>Applied prompt engineering techniques and integrated LLM APIs</li>
+            <li>Document processing, text chunking, embeddings, and vector retrieval</li>
+            <li>LangChain and LangGraph workflows for intelligent AI agents</li>
+            <li>Prompt engineering and LLM API integration</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- SKILLS SECTION -->
     <section class="skills section" id="skills">
       <div class="skills-heading reveal">
-        <div class="section-label">
-          <span>04</span> Toolkit
-        </div>
+        <div class="section-label"><span>04</span> Toolkit</div>
         <h2>Skills that <em>ship.</em></h2>
       </div>
-
       <div class="skill-grid reveal">
-
-        <article>
-          <span class="skill-number">01</span>
-          <h3>Generative AI</h3>
-          <p>LLMs, RAG, prompt engineering, context grounding, hallucination reduction</p>
-        </article>
-
-        <article>
-          <span class="skill-number">02</span>
-          <h3>Agentic AI</h3>
-          <p>LangGraph, AI agents, tool calling, workflow orchestration</p>
-        </article>
-
-        <article>
-          <span class="skill-number">03</span>
-          <h3>Vector Databases & Embeddings</h3>
-          <p>FAISS, Pinecone, Sentence Transformers, SBERT</p>
-        </article>
-
-        <article>
-          <span class="skill-number">04</span>
-          <h3>Cloud & APIs</h3>
-          <p>Azure OpenAI, Azure Blob Storage, AWS Bedrock, FastAPI</p>
-        </article>
-
-        <article>
-          <span class="skill-number">05</span>
-          <h3>Programming</h3>
-          <p>Python, SQL</p>
-        </article>
-
-        <article>
-          <span class="skill-number">06</span>
-          <h3>Python Libraries</h3>
-          <p>Pandas, NumPy, scikit-learn</p>
-        </article>
-
-        <article>
-          <span class="skill-number">07</span>
-          <h3>Developer Tools</h3>
-          <p>Git, GitHub, VS Code, LLM application development</p>
-        </article>
-
+        <article><span class="skill-number">01</span><h3>Generative AI</h3><p>LLMs, RAG, prompt engineering, context grounding, hallucination reduction</p></article>
+        <article><span class="skill-number">02</span><h3>Agentic AI</h3><p>LangGraph, AI agents, tool calling, workflow orchestration</p></article>
+        <article><span class="skill-number">03</span><h3>Data & Search</h3><p>FAISS, Pinecone, Azure AI Search, Sentence Transformers, SBERT</p></article>
+        <article><span class="skill-number">04</span><h3>Cloud & APIs</h3><p>Azure OpenAI, Azure Blob Storage, AWS Bedrock, FastAPI</p></article>
+        <article><span class="skill-number">05</span><h3>Programming</h3><p>Python, SQL, Pandas, NumPy</p></article>
+        <article><span class="skill-number">06</span><h3>Developer Tools</h3><p>Git, GitHub, VS Code, LLM application development</p></article>
       </div>
     </section>
 
-    <!-- CONTACT SECTION -->
+    <section class="education section" id="education">
+      <div class="section-label reveal"><span>05</span> Education</div>
+      <div class="education-card reveal">
+        <div><span>Bachelor of Engineering</span><h3>Electronics and Communication Engineering</h3></div>
+        <div class="education-meta"><strong>8.1 CGPA</strong><time>2022 – 2026</time></div>
+      </div>
+    </section>
+
     <section class="contact section" id="contact">
       <div class="contact-inner reveal">
-        <span class="contact-kicker">
-          Have a role or project in mind?
-        </span>
-
-        <h2>Let's build something <em>intelligent.</em></h2>
-
-        <a class="contact-email" href="mailto:harish004k@gmail.com">
-          harish004k@gmail.com <span>↗</span>
-        </a>
-
+        <span class="contact-kicker">Have a role or project in mind?</span>
+        <h2>Let’s build something <em>intelligent.</em></h2>
+        <a class="contact-email" href="mailto:harish004k@gmail.com">harish004k@gmail.com <span>↗</span></a>
         <div class="contact-links">
           <a href="https://www.linkedin.com/in/harish-kumar-k-72026b29b" target="_blank" rel="noopener">LinkedIn ↗</a>
           <a href="https://github.com/harish004k" target="_blank" rel="noopener">GitHub ↗</a>
@@ -345,10 +190,8 @@
         </div>
       </div>
     </section>
-
   </main>
 
-  <!-- FOOTER -->
   <footer>
     <div class="footer-inner">
       <span>© 2026 Harish Kumar K</span>
@@ -356,7 +199,6 @@
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>
-
   <script src="script.js"></script>
 </body>
 </html>
