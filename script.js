@@ -41,7 +41,7 @@ document.querySelectorAll(".reveal").forEach((element) => observer.observe(eleme
 const pageSections = {
   home: [document.querySelector(".hero"), document.querySelector(".ticker")],
   about: [document.getElementById("about")],
-  work: [document.getElementById("work")],
+  Projects: [document.getElementById("Projects")],
   experience: [document.getElementById("experience")],
   skills: [document.getElementById("skills")],
   education: [document.getElementById("education")],

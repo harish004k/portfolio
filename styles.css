@@ -101,7 +101,7 @@ em { color: var(--emphasis); font-style: normal; }
 .section-label { display: flex; align-items: center; gap: 10px; color: var(--muted-soft); text-transform: uppercase; font-size: 11px; font-weight: 800; letter-spacing: 1.8px; }
 .section-label span { color: var(--orange); }
 .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 90px; margin-top: 28px; }
-.about-grid h2, .work-heading h2, .experience-heading h2, .skills-heading h2 { margin: 0; font-size: clamp(42px, 5vw, 64px); line-height: 1.08; letter-spacing: -3px; }
+.about-grid h2, .Projects-heading h2, .experience-heading h2, .skills-heading h2 { margin: 0; font-size: clamp(42px, 5vw, 64px); line-height: 1.08; letter-spacing: -3px; }
 .about-copy { padding-top: 8px; }
 .about-copy p { color: var(--muted); line-height: 1.75; font-size: 17px; }
 .mini-stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); margin-top: 30px; padding-top: 24px; }
@@ -111,9 +111,9 @@ em { color: var(--emphasis); font-style: normal; }
 .mini-stats strong { font: 800 28px "Manrope"; }
 .mini-stats span { color: var(--muted-soft); font-size: 12px; margin-top: 5px; }
 
-.work { max-width: none; padding: 110px max(28px, calc((100% - 1124px) / 2)); background: var(--cream); }
-.work-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 44px; }
-.work-heading h2 { font-size: 54px; }
+.Projects { max-width: none; padding: 110px max(28px, calc((100% - 1124px) / 2)); background: var(--cream); }
+.Projects-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 44px; }
+.Projects-heading h2 { font-size: 54px; }
 .project-card { max-width: 1124px; margin: auto; min-height: 510px; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); display: grid; grid-template-columns: 1.04fr .96fr; overflow: hidden; }
 .project-preview { background: var(--preview-bg); display: grid; place-items: center; min-height: 510px; position: relative; }
 .project-preview:before { content: ""; position: absolute; width: 250px; height: 250px; border: 1px solid rgba(22,55,45,.08); border-radius: 50%; left: -90px; bottom: -90px; }
@@ -132,10 +132,13 @@ em { color: var(--emphasis); font-style: normal; }
 .project-info { padding: 50px 48px 42px; }
 .project-type { color: var(--muted-soft); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; }
 .project-info h3 { margin: 18px 0 14px; font-size: 34px; letter-spacing: -1.5px; }
-.project-info > p { color: var(--muted); line-height: 1.65; }
+.project-info > p { margin: 0 0 18px; color: var(--muted); line-height: 1.65; }
+.project-info h4 { margin: 24px 0 10px; font: 700 15px "Manrope", sans-serif; }
 .project-list { padding: 0 0 0 17px; color: var(--muted); line-height: 1.7; font-size: 14px; }
+.project-info .project-list { margin: 0; }
 .project-list li::marker { color: var(--orange); }
 .tech-tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 22px 0 28px; }
+.project-info .tech-tags { margin: 0 0 24px; }
 .tech-tags span { border: 1px solid var(--line); border-radius: 999px; padding: 7px 9px; font-size: 11px; color: var(--muted); }
 .project-link { border-bottom: 1px solid var(--ink); padding-bottom: 5px; font-size: 14px; font-weight: 700; }
 .project-link span { margin-left: 9px; }
@@ -215,11 +218,11 @@ footer { background: var(--cream); border-top: 1px solid var(--line); }
   .card-top { right: -2px; top: 70px; }
   .card-bottom { left: -2px; bottom: 55px; }
   .about, .experience { padding-top: 80px; padding-bottom: 80px; }
-  .about-grid h2, .work-heading h2, .experience-heading h2, .skills-heading h2 { font-size: 42px; letter-spacing: -2px; }
+  .about-grid h2, .Projects-heading h2, .experience-heading h2, .skills-heading h2 { font-size: 42px; letter-spacing: -2px; }
   .mini-stats strong { font-size: 22px; }
-  .work, .skills { padding: 80px 20px; }
-  .work-heading, .experience-heading, .skills-heading { display: block; }
-  .work-heading h2, .experience-heading h2, .skills-heading h2 { margin-top: 18px; }
+  .Projects, .skills { padding: 80px 20px; }
+  .Projects-heading, .experience-heading, .skills-heading { display: block; }
+  .Projects-heading h2, .experience-heading h2, .skills-heading h2 { margin-top: 18px; }
   .project-preview { min-height: 360px; }
   .chat-window { min-width: 300px; width: 86%; height: 300px; }
   .chat-bar small { margin-left: 35px; }
@@ -392,7 +395,6 @@ main, footer { position: relative; z-index: 2; }
 .education-card h3 { margin: 10px 0 0; font-size: 28px; }
 .education-meta { display: flex; flex-direction: column; align-items: end; gap: 7px; color: var(--muted); }
 
-.title-word { display: inline-block; white-space: nowrap; }
 .ch { display: inline-block; transition: color .15s, transform .15s; }
 .ch:hover { color: var(--accent); transform: translateY(-6px) rotate(-4deg); }
 .reveal.visible { animation: wipe .7s ease both; }
