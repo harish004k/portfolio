@@ -93,12 +93,22 @@ if (!reducedMotion && h1) {
   const text = h1.textContent.trim();
   h1.setAttribute("aria-label", text);
   h1.textContent = "";
-  [...text].forEach((char, index) => {
-    const span = document.createElement("span");
-    span.className = char === " " ? "ch title-space" : "ch";
-    span.style.transitionDelay = `${Math.min(index * 18, 900)}ms`;
-    span.textContent = char === " " ? "\u00a0" : char;
-    h1.appendChild(span);
+  let index = 0;
+  text.split(" ").forEach((word, wordIndex) => {
+    if (wordIndex > 0) {
+      h1.appendChild(document.createTextNode(" "));
+      index++;
+    }
+    const wordSpan = document.createElement("span");
+    wordSpan.className = "title-word";
+    [...word].forEach((char) => {
+      const span = document.createElement("span");
+      span.className = "ch";
+      span.style.transitionDelay = `${Math.min(index++ * 18, 900)}ms`;
+      span.textContent = char;
+      wordSpan.appendChild(span);
+    });
+    h1.appendChild(wordSpan);
   });
 }
 
