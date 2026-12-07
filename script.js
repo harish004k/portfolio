@@ -221,6 +221,7 @@ const web = webCanvas.getContext("2d");
 const spiderCanvas = document.getElementById("crawler");
 const spider = spiderCanvas.getContext("2d");
 const showCanvasEffects = matchMedia("(min-width: 681px) and (pointer: fine)").matches;
+const showMobileSpider = matchMedia("(max-width: 680px), (pointer: coarse)").matches;
 let width = 0;
 let height = 0;
 let nodes = [];
@@ -231,22 +232,26 @@ function sizeCanvases() {
   const ratio = devicePixelRatio || 1;
   width = innerWidth;
   height = innerHeight;
-  [webCanvas, spiderCanvas].forEach((canvas) => {
-    canvas.width = width * ratio;
-    canvas.height = height * ratio;
-  });
-  web.setTransform(ratio, 0, 0, ratio, 0, 0);
+  spiderCanvas.width = width * ratio;
+  spiderCanvas.height = height * ratio;
   spider.setTransform(ratio, 0, 0, ratio, 0, 0);
-  nodes = Array.from({ length: Math.min(70, Math.round(width * height / 18000)) }, () => ({
-    x: Math.random() * width,
-    y: Math.random() * height,
-    vx: (Math.random() - .5) * .28,
-    vy: (Math.random() - .5) * .28
-  }));
+  if (showCanvasEffects) {
+    webCanvas.width = width * ratio;
+    webCanvas.height = height * ratio;
+    web.setTransform(ratio, 0, 0, ratio, 0, 0);
+    nodes = Array.from({ length: Math.min(70, Math.round(width * height / 18000)) }, () => ({
+      x: Math.random() * width,
+      y: Math.random() * height,
+      vx: (Math.random() - .5) * .28,
+      vy: (Math.random() - .5) * .28
+    }));
+  }
 }
-if (showCanvasEffects) {
+if (showCanvasEffects || showMobileSpider) {
   sizeCanvases();
   addEventListener("resize", sizeCanvases);
+}
+if (showCanvasEffects) {
   addEventListener("pointermove", (event) => { mouse.x = event.clientX; mouse.y = event.clientY; });
 }
 
@@ -382,6 +387,14 @@ function drawWeb() {
   if (!reducedMotion) requestAnimationFrame(drawWeb);
 }
 
+function drawSpider() {
+  drawWidow();
+  time++;
+  if (!reducedMotion) requestAnimationFrame(drawSpider);
+}
+
 if (showCanvasEffects) {
   drawWeb();
+} else if (showMobileSpider) {
+  drawSpider();
 }

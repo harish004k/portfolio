@@ -395,13 +395,15 @@ main, footer { position: relative; z-index: 2; }
 .education-card h3 { margin: 10px 0 0; font-size: 28px; }
 .education-meta { display: flex; flex-direction: column; align-items: end; gap: 7px; color: var(--muted); }
 
+.title-word { display: inline-block; white-space: nowrap; }
 .ch { display: inline-block; transition: color .15s, transform .15s; }
 .ch:hover { color: var(--accent); transform: translateY(-6px) rotate(-4deg); }
 .reveal.visible { animation: wipe .7s ease both; }
 @keyframes wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 
-@media (max-width: 680px) {
-  .noise, #web, #crawler { display: none; }
+@media (max-width: 680px), (pointer: coarse) {
+  .noise, #web { display: none; }
+  #crawler { display: block; z-index: 3; opacity: .45; }
   .demo-card { width: 92%; height: 420px; }
   .demo-body { grid-template-columns: 1fr; overflow: hidden; }
   .demo-questions { border-right: 0; border-bottom: 1px solid var(--line); flex-direction: row; overflow-x: auto; }
