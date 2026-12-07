@@ -210,6 +210,7 @@ const webCanvas = document.getElementById("web");
 const web = webCanvas.getContext("2d");
 const spiderCanvas = document.getElementById("crawler");
 const spider = spiderCanvas.getContext("2d");
+const showCanvasEffects = matchMedia("(min-width: 681px) and (pointer: fine)").matches;
 let width = 0;
 let height = 0;
 let nodes = [];
@@ -233,9 +234,11 @@ function sizeCanvases() {
     vy: (Math.random() - .5) * .28
   }));
 }
-sizeCanvases();
-addEventListener("resize", sizeCanvases);
-addEventListener("pointermove", (event) => { mouse.x = event.clientX; mouse.y = event.clientY; });
+if (showCanvasEffects) {
+  sizeCanvases();
+  addEventListener("resize", sizeCanvases);
+  addEventListener("pointermove", (event) => { mouse.x = event.clientX; mouse.y = event.clientY; });
+}
 
 const widow = { x: width - 80, y: 80, vx: 0, vy: 0, angle: Math.PI / 2, legs: [] };
 
@@ -369,8 +372,6 @@ function drawWeb() {
   if (!reducedMotion) requestAnimationFrame(drawWeb);
 }
 
-if (reducedMotion) {
-  drawWeb();
-} else {
+if (showCanvasEffects) {
   drawWeb();
 }
